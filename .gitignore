@@ -1,0 +1,12 @@
+src/px4_msgs/
+build/
+install/
+log/
+.vscode/
+
+__pycache__/
+*.pyc
+
+checkpoints/
+results/
+ppo_drone_tensorboard/
